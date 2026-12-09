@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elefante Asiatico</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/ElefanteAsiatico1.jpg" alt="Elefante Asiatico">
+            <img class="slide" src="../FotosAnimais/Savana/ElefanteAsiatico2.jpg" alt="Elefante Asiatico">
+            <img class="slide" src="../FotosAnimais/Savana/ElefanteAsiatico3.jpg" alt="Elefante Asiatico">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+            <span class="bolinha" onclick="irParaSlide(2)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Elefante Asiatico</h1>
+            <h2 class="subtitulo">Elephas maximus</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>O elefante-asiático (Elephas maximus) é um dos maiores mamíferos terrestres do planeta e o maior da Ásia, destacando-se pela sua inteligência notável, porte robusto e 
+                        natureza altamente social. Dotado de uma tromba musculada e extremamente sensível, orelhas mais pequenas e arredondadas do que as do seu parente africano e uma fronte 
+                        com duas saliências proeminentes, este gigante alia força impressionante a uma grande capacidade de aprendizagem. Vive em grupos familiares liderados por uma fêmea adulta, 
+                        comunicando através de sons graves e de baixa frequência, toques com a tromba e sinais posturais.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_ElefanteAsiatico.jpeg" alt="Habitat natural do Elefante Asiatico">
+                        <p>O elefante-asiático habita preferencialmente florestas tropicais e subtropicais, bosques caducifólios, prados altos e zonas de matagal com acesso regular a água doce e 
+                            sombra. Estes mamíferos adaptam-se a vários tipos de coberto vegetal ao longo do ano, procurando áreas ricas em gramíneas e bambus nas estações mais húmidas e deslocando-se 
+                            para zonas mais arborizadas ou ribeirinhas nos períodos mais secos. A sua distribuição natural estende-se pelo Sul e Sudeste Asiático, incluindo países como a Índia, 
+                            o Sri Lanka, a Tailândia, a Malásia, a Indonésia (Samatra e Bornéu), o Nepal, o Butão, Myanmar e o Camboja.</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>O elefante-asiático é um herbívoro generalista que dedica grande parte do dia à procura e ingestão de alimento, podendo consumir mais de 100 a 150 quilos de vegetação diariamente. 
+                        A sua dieta é composta principalmente por gramíneas, bambus, folhas, rebentos, cascas de árvores, raízes, flores e frutos silvestres, complementados com água abundante e 
+                        fontes minerais. Utiliza a extremidade da tromba — que possui um único "dedo" preênsil superior — para agarrar ervas, arrancar ramos e levar alimento diretamente à boca 
+                        com grande destreza.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>Ao contrário do elefante-africano, apenas alguns machos adultos de elefante-asiático desenvolvem presas de marfim compridas e visíveis; muitas fêmeas e vários machos têm presas muito curtas ou ausentes (sendo estes últimos chamados maknas).</li>
+                        <li>A ponta da tromba dispõe de um prolongamento preênsil único na parte superior, que funciona quase como uma pinça para manipular objetos pequenos ou colher folhas com precisão.</li>
+                        <li>Apresenta uma fronte característica com duas cúpulas ou saliências na cabeça e orelhas de menor dimensão, cujas margens superiores costumam dobrar-se ligeiramente para a frente com a idade.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">Os nossos Elefantes Asiaticos</h3>
+                    <p>No Zoo Jonçela, um grupo harmonioso de elefantes-asiáticos — liderado pela experiente fêmea Maya e acompanhado pelas fêmeas Tara e Asha — atrai olhares curiosos na zona asiática do parque. Com 22 anos de idade, 
+                        a Maya exibe um porte sereno e orelhas de contornos bem definidos, medindo cerca de 2,6 metros de altura ao garrote e pesando perto de 3.100 kg. A Tara e a Asha, com 14 e 
+                        8 anos, mostram-se ativas e brincalhonas, pesando cerca de 2.650 kg e 1.850 kg, respetivamente. O grupo partilha um amplo recinto com tanque de água, zonas de sombra, 
+                        troncos e enriquecimento ambiental, onde evidenciam a sua inteligência e espírito de entreajuda.</p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Proboscidea</dd>
+
+                    <dt>Família</dt>
+                    <dd>Elephantidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Elephas</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Elephas maximus</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>5,5 a 6,5 metros de comprimento</dd>
+
+                    <dt>Peso</dt>
+                    <dd>2 a 5 toneladas</dd>
+
+                    <dt>Vida</dt>
+                    <dd>50 a 60 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 18 a 22 meses</dd>
+                    <dd>Altura: 80 a 90 centímetros</dd>
+                    <dd>Peso: 80 a 120 quilos</dd>
+                </dl>
+
+                <h3>Já ouviu algum Elefante Asiatico?</h3>
+                    <button id="btnSom" class="botao-som">🔊 Ouvir o som</button>
+                    <audio id="somAnimal" src="../Som/Som_Elefante.mp3"></audio>
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>

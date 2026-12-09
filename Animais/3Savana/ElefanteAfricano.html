@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elefante Africano</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/ElefanteAfricano1.jpg" alt="Elefante Africano">
+            <img class="slide" src="../FotosAnimais/Savana/ElefanteAfricano2.jpg" alt="Elefante Africano">
+            <img class="slide" src="../FotosAnimais/Savana/ElefanteAfricano3.jpg" alt="Elefante Africano">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+            <span class="bolinha" onclick="irParaSlide(2)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Elefante Africano</h1>
+            <h2 class="subtitulo">Loxodonta africana</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>O elefante-africano (Loxodonta africana) é o maior mamífero terrestre do planeta, destacando-se pela sua imponência física, inteligência extraordinária e forte coesão social. 
+                        Dotado de uma tromba musculada e extremamente versátil, grandes orelhas em forma de leque e longas presas de marfim, este gigante alia uma força descomunal a uma 
+                        sensibilidade notável. Vive em sociedades matriarcais complexas lideradas pela fêmea mais velha e experiente, comunicando através de vocalizações variadas, gestos 
+                        táteis e vibrações sísmicas transmitidas pelo solo.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_ElefanteAfricano.jpeg" alt="Habitat natural do Elefante Africano">
+                        <p>O elefante-africano habita preferencialmente savanas abertas, bosques de acácia, planícies herbáceas, zonas pantanosas e matagais semiáridos, mantendo-se sempre dentro 
+                            de um raio acessível a fontes permanentes de água. Estes mamíferos desempenham um papel ecológico vital como engenheiros de ecossistemas, abrindo clareiras na vegetação 
+                            densa e escavando leitos secos de rios para aceder a água subterrânea utilizada por inúmeras outras espécies. A sua distribuição natural estende-se pela África Subsariana, 
+                            com maiores concentrações na África Austral e Oriental.</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>O elefante-africano é um herbívoro generalista de enorme apetite, passando até 16 horas por dia a alimentar-se para suprir as suas necessidades energéticas. A sua dieta é 
+                        composta por ervas, folhas, ramos tenros, cascas de árvores, raízes, frutos e sementes, podendo consumir diariamente entre 150 e 200 quilos de matéria vegetal e beber até 
+                        150 litros de água. Para recolher e preparar o alimento, utiliza a tromba preênsil com precisão milimétrica e emprega as presas para descascar troncos e desenterrar raízes 
+                        ricas em nutrientes.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>A tromba de um elefante possui mais de 40.000 músculos, conferindo-lhe força suficiente para derrubar árvores e delicadeza para apanhar uma única folha ou folha de erva do chão.</li>
+                        <li>As suas enormes orelhas funcionam como um sistema natural de termorregulação: ao abaná-las, o elefante arrefece o sangue que circula numa extensa rede de vasos sanguíneos junto à pele.</li>
+                        <li>Tem a gestação mais longa de todos os mamíferos terrestres — quase dois anos —, nascendo as crias já com um cérebro bem desenvolvido e o apoio imediato de todas as fêmeas da manada.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">Os nossos Elefantes Africanos</h3>
+                    <p>No Zoo Jonçela, uma família unida de elefantes-africanos — liderada pela experiente matriarca Tembo e acompanhada pelas fêmeas Zuri e Malaika — marca presença na grande zona da savana africana do 
+                        parque. Com 24 anos de idade, a Tembo exibe um porte majestoso e presas bem desenvolvidas, medindo cerca de 3,2 metros de altura ao garrote e pesando perto de 3.800 kg. A 
+                        Zuri e a Malaika, com 15 e 9 anos, apresentam uma compleição robusta e temperamento curioso, pesando cerca de 3.100 kg e 2.200 kg, respetivamente. O grupo partilha um 
+                        amplo recinto naturalizado com lagoa para banhos, zonas de lama, árvores de sombra e enriquecimento alimentar variado, onde demonstram os seus laços familiares profundos.</p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Proboscidea</dd>
+
+                    <dt>Família</dt>
+                    <dd>Elephantidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Loxodonta</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Loxodonta africana</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>6,0 a 7,5 metros de comprimento</dd>
+
+                    <dt>Peso</dt>
+                    <dd>3 a 6 toneladas</dd>
+
+                    <dt>Vida</dt>
+                    <dd>60 a 70 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 22 meses</dd>
+                    <dd>Altura: 85 a 100 centímetros</dd>
+                    <dd>Peso: 90 a 120 quilos</dd>
+                </dl>
+
+                <h3>Já ouviu algum Elefante Africano?</h3>
+                    <button id="btnSom" class="botao-som">🔊 Ouvir o som</button>
+                    <audio id="somAnimal" src="../Som/Som_Elefante.mp3"></audio>
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>

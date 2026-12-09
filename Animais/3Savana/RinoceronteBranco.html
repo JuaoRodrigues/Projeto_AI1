@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rinoceronte Branco</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/RinoceronteBranco1.webp" alt="Rinoceronte Branco">
+            <img class="slide" src="../FotosAnimais/Savana/RinoceronteBranco2.webp" alt="Rinoceronte Branco">
+            <img class="slide" src="../FotosAnimais/Savana/RinoceronteBranco3.avif" alt="Rinoceronte Branco">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+            <span class="bolinha" onclick="irParaSlide(2)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Rinoceronte Branco</h1>
+            <h2 class="subtitulo">Ceratotherium simum</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>O rinoceronte-branco (Ceratotherium simum) é a maior e mais pesada espécie de rinoceronte existente e o segundo maior mamífero terrestre do planeta, logo a seguir ao elefante. 
+                        Destaca-se pelo corpo volumoso, pela cabeça alongada e baixa, por uma corcova muscular proeminente na nuca que sustenta o peso da cabeça e por dois cornos sobre o 
+                        focinho — sendo o anterior habitualmente maior do que o posterior. Apesar de ser frequentemente mais sociável do que outras espécies de rinocerontes, formando por vezes 
+                        pequenos grupos temporários ou associações de fêmeas e crias, mantém uma forte ligação ao território e comunica através de bufar, grunhidos, sons de assobio e marcas odoríferas.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_RinoceronteBranco.jpeg" alt="Habitat natural do Rinoceronte Branco">
+                        <p>O rinoceronte-branco habita preferencialmente savanas abertas, planícies herbáceas extensas, matagais secos e zonas de transição com árvores dispersas e abundância de gramíneas 
+                            curtas. Estes mamíferos dependem de espaços amplos com acesso a pontos de água e charcos de lama, onde se rebolam para regular a temperatura corporal e proteger a pele 
+                            contra o sol e parasitas. A sua distribuição natural concentra-se em populações protegidas da África Austral e Oriental (sobretudo na África do Sul, Namíbia, Botsuana, 
+                            Zimbabué e Quénia).</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>O rinoceronte-branco é um herbívoro pastador altamente especializado no consumo de ervas curtas e macias. A sua dieta é composta quase exclusivamente por gramíneas rasteiras, que corta 
+                        com grande eficiência graças ao seu lábio superior largo, reto e quadrado, ideal para "aparar" a vegetação junto ao solo como um corta-relva natural. Alimenta-se sobretudo 
+                        nas horas mais frescas da manhã e do final da tarde ou à noite, procurando zonas de pastagem renovada e deslocando-se regularmente para beber água.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>Os dois cornos são constituídos por queratina compacta sem núcleo ósseo e crescem ao longo de toda a vida; o corno frontal pode atingir mais de 1 metro de comprimento, sendo usado para abrir caminho na vegetação, afastar rivais e proteger as crias.</li>
+                        <li>Ao caminhar ou trotar, o rinoceronte-branco mantém a cabeça baixa quase ao nível do solo, uma postura natural ligada ao peso da cabeça e ao hábito de pastar ervas rasteiras.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">Os nossos Rinocerontes Brancos</h3>
+                    <p>No Zoo Jonçela, </p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Perissodactyla</dd>
+
+                    <dt>Família</dt>
+                    <dd>Rhinocerotidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Ceratotherium</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Ceratotherium simum</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>3,4 a 4,0 metros de comprimento</dd>
+
+                    <dt>Peso</dt>
+                    <dd>1,7 a 3,6 toneladas</dd>
+
+                    <dt>Vida</dt>
+                    <dd>35 a 45 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 16 a 18 meses</dd>
+                    <dd>Altura: 1 metro</dd>
+                    <dd>Peso: 40 a 65 quilos</dd>
+                </dl>
+
+                <h3>Já ouviu algum Rinoceronte Branco?</h3>
+                    <button id="btnSom" class="botao-som">🔊 Ouvir o som</button>
+                    <audio id="somAnimal" src="../Som/Som_Rinoceronte.mp3"></audio>
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>

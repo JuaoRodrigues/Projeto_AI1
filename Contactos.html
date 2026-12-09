@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos - Jardim Zoológico</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="contactos.css">
+    <script src="https://unpkg.com/react@16/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@16/umd/react-dom.development.js" crossorigin></script>
+</head>
+<body>
+    <header>
+        <nav id="menu-navegacao" class="menu-solido">
+            <a href="Inicio.html">
+                <img class="logo-canto" src="Logos/logo_urso.png" alt="Logo">
+            </a>
+            <div class="links-menu">
+                <a href="#">Início</a>
+                <a href="#">Ainda</a>
+                <a href="#">Não</a>
+                <a href="#">Sei</a>
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pagina-contactos">
+        <section class="cabecalho-contactos">
+            <h1 class="titulo-contactos">Contactos</h1>
+            <h2 class="subtitulo-contactos">Fale connosco para dúvidas, visitas ou sugestões</h2>
+        </section>
+
+        <div id="root-contactos"></div>
+    </main>
+
+    <footer class="rodape">
+        <a href="Inicio.html">
+            <img class="logo-rodape" src="Logos/logo_urso.png" alt="Logo do Zoo Jonçela">
+        </a>
+        <nav class="rodape-links">
+            <a href="Inicio.html">Início</a>
+            <a href="Bilhetes.html">Bilhetes</a>
+            <a href="Contactos.html">Contactos</a>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="contactos_react.js"></script>
+</body>
+</html>

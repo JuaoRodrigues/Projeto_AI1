@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palanca Negra</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/Palanca1.webp" alt="Palanca">
+            <img class="slide" src="../FotosAnimais/Savana/Palanca2.webp" alt="Palanca">
+            <img class="slide" src="../FotosAnimais/Savana/Palanca3.jpg" alt="Palanca">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+            <span class="bolinha" onclick="irParaSlide(2)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Palanca Negra</h1>
+            <h2 class="subtitulo">Hippotragus niger</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>A palanca-negra (Hippotragus niger) é um dos antílopes mais majestosos e emblemáticos do continente africano, destacando-se pela sua postura altiva, musculatura compacta e 
+                        pelos imponentes chifres anelados e curvos que ambos os sexos ostentam. Dotada de uma crina ereta ao longo do pescoço e de contrastes marcantes entre o negro profundo 
+                        (nos machos adultos) ou o castanho-avermelhado (nas fêmeas e juvenis) e o branco puro do ventre e da face, esta espécie alia elegância a uma notável resistência física. 
+                        Vive em manadas matriarcais coesas lideradas por uma fêmea dominante, enquanto os machos adultos defendem vigorosamente os seus territórios.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_Palanca.jpeg" alt="Habitat natural do Palanca">
+                        <p>A palanca-negra habita preferencialmente bosques abertos de miombo, savanas arborizadas e zonas de transição entre floresta clara e prados herbáceos, sempre na proximidade 
+                            de fontes permanentes de água. Estes antílopes dependem de ecossistemas que combinem pastagens de gramíneas médias com cobertura arbórea suficiente para abrigo e proteção 
+                            contra o calor intenso e predadores. A sua distribuição natural estende-se pela África Austral e Oriental, com destaque para a subespécie endémica palanca-negra-gigante 
+                            (Hippotragus niger variani) em Angola.</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>A palanca-negra é um herbívoro ruminante essencialmente pastador, complementando a alimentação com folhagem arbustiva. A sua dieta é composta sobretudo por gramíneas de altura média, 
+                        rebentos frescos, folhas de árvores baixas, vagens e ervas aromáticas, variando consoante a disponibilidade sazonal entre a estação das chuvas e a estação seca. Alimenta-se principalmente 
+                        nas primeiras horas da manhã e ao final da tarde, deslocando-se diariamente até pontos de água para beber e ingerir sais minerais naturais no solo.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>Os chifres curvos e estriados crescem ao longo de toda a vida e podem ultrapassar 1,5 metros de comprimento nos machos (especialmente na subespécie gigante de Angola), sendo usados em duelos ritualizados de joelhos para evitar ferimentos fatais.</li>
+                        <li>Todos os indivíduos nascem com pelagem castanho-clara para se camuflarem na vegetação seca; apenas por volta dos três anos de idade os machos adquirem a coloração negro-azeviche característica da maturidade.</li>
+                        <li>Quando encurralada por predadores como leões ou hienas, a palanca-negra não foge cegamente — vira-se para enfrentar o atacante e utiliza os seus chifres afiados como defesa letal.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">As nossas Palancas</h3>
+                    <p>No Zoo Jonçela, </p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Artiodactyla</dd>
+
+                    <dt>Família</dt>
+                    <dd>Bovidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Hippotragus</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Hippotragus niger</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>1,9 a 2,5 metros de comprimento</dd>
+
+                    <dt>Peso</dt>
+                    <dd>190 a 270 quilos</dd>
+
+                    <dt>Vida</dt>
+                    <dd>16 a 19 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 9 meses</dd>
+                    <dd>Altura: 80 centímetros</dd>
+                    <dd>Peso: 13 a 18 quilos</dd>
+                </dl>
+
+                <h3>Já ouviu alguma Palanca?</h3>
+                    <button id="btnSom" class="botao-som">🔊 Ouvir o som</button>
+                    <audio id="somAnimal" src="../Som/Som_Palanca.mp3"></audio>
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>

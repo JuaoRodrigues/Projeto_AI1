@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitatunga</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/Sitatunga1.jpg" alt="Sitatunga">
+            <img class="slide" src="../FotosAnimais/Savana/Sitatunga2.jpg" alt="Sitatunga">
+            <img class="slide" src="../FotosAnimais/Savana/Sitatunga3.jpg" alt="Sitatunga">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+            <span class="bolinha" onclick="irParaSlide(2)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Sitatunga</h1>
+            <h2 class="subtitulo">Tragelaphus spekii</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>A sitatunga (Tragelaphus spekii) é um antílope de médio porte altamente especializado na vida em zonas pantanosas e aquáticas, destacando-se pela sua pelagem longa, densa e 
+                        oleosa — que varia entre o castanho-avermelhado nas fêmeas e juvenis e o castanho-acinzentado escuro nos machos adultos — marcada por riscas e manchas brancas discretas. 
+                        Dotada de cascos excepcionalmente longos e afastados que distribuem o peso corporal sobre terrenos lamacentos, e nos machos de chifres longos e torcidos em espiral com 
+                        pontas claras, esta espécie alia agilidade aquática a um comportamento esquivo e discreto. Vive geralmente de forma solitária ou em pequenos grupos familiares de fêmeas 
+                        e crias, deslocando-se silenciosamente entre juncos e papiros.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_Sitatunga.jpeg" alt="Habitat natural da Sitatunga">
+                        <p>A sitatunga habita preferencialmente pântanos permanentes, zonas húmidas densas, margens de rios, deltas interiores e áreas inundadas cobertas por papiros, caniços e junco 
+                            alto. Estes antílopes dependem de ecossistemas aquáticos com vegetação cerrada que lhes proporciona abrigo seguro contra predadores terrestres, abrindo trilhos estreitos 
+                            através dos caniços para se deslocarem e descansarem sobre plataformas de vegetação achatada. A sua distribuição natural estende-se pela África Central, Ocidental e 
+                            Oriental, bem como por partes da África Austral, como o Delta do Okavango e a bacia do rio Congo.</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>A sitatunga é um herbívoro seletivo e ruminante, perfeitamente adaptado ao consumo da vegetação característica das zonas húmidas. A sua dieta é composta essencialmente por folhas 
+                        tenras, rebentos de papiros, juncos, caniços, gramíneas aquáticas, flores, frutos caídos e cascas de arbustos ribeirinhos. Alimenta-se sobretudo ao amanhecer, ao anoitecer 
+                        e durante a noite, entrando frequentemente na água até à altura dos ombros para alcançar plantas submersas ou flutuantes inacessíveis a outros antílopes.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>Os seus cascos alongados e flexíveis — que podem ultrapassar os 10 centímetros de comprimento — funcionam como verdadeiras "raquetes de neve" na lama, impedindo que o animal se afunde em terrenos pantanosos e lodosos.</li>
+                        <li>É uma excelente nadadora: quando se sente ameaçada por predadores como leopardos ou pitões, mergulha quase por completo na água, deixando apenas as narinas e os olhos acima da superfície até o perigo passar.</li>
+                        <li>A sua pelagem possui uma secreção oleosa repelente à água que mantém o pelo seco e ajuda a isolar o corpo termicamente durante longos períodos de imersão em águas frescas.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">As nossas Sitatungas</h3>
+                    <p>No Zoo Jonçela, um tranquilo grupo de sitatungas — liderado pelo elegante macho Okavango e acompanhado pelas fêmeas Lualaba e Kasai — encanta os visitantes na zona das zonas 
+                        húmidas africanas do parque. Com 6 anos de idade, o Okavango exibe uma pelagem castanho-escura brilhante e chifres longos em espiral, medindo cerca de 1,05 metros de altura 
+                        ao garrote e pesando perto de 105 kg. A Lualaba e a Kasai, com 5 e 3 anos, apresentam uma pelagem castanho-avermelhada com riscas brancas delicadas, pesando cerca de 65 kg 
+                        e 58 kg, respetivamente. O grupo partilha um amplo recinto naturalizado com lagoa pouco profunda, zonas lamacentas e vegetação palustre densa, onde demonstram a sua 
+                        notável agilidade aquática.</p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Artiodactyla</dd>
+
+                    <dt>Família</dt>
+                    <dd>Bovidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Tragelaphus</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Tragelaphus spekii</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>1,25 a 1,7 metros de comprimento</dd>
+
+                    <dt>Peso</dt>
+                    <dd>50 a 125 quilos</dd>
+
+                    <dt>Vida</dt>
+                    <dd>15 a 19 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 8 meses</dd>
+                    <dd>Altura: 55 a 65 centímetros</dd>
+                    <dd>Peso: 4 a 5 quilos</dd>
+                </dl>
+
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>

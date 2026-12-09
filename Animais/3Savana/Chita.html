@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chita</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/Chita1.jpg" alt="Chita">
+            <img class="slide" src="../FotosAnimais/Savana/Chita2.jpg" alt="Chita">
+            <img class="slide" src="../FotosAnimais/Savana/Chita3.webp" alt="Chita">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+            <span class="bolinha" onclick="irParaSlide(2)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Chita</h1>
+            <h2 class="subtitulo">Acinonyx jubatus</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>A chita (Acinonyx jubatus) é o mamífero terrestre mais rápido do planeta, destacando-se pela sua silhueta aerodinâmica, pernas longas e pelagem dourada salpicada de pintas negras 
+                        maciças. Dotada de uma coluna vertebral extremamente flexível, pulmões de grande capacidade e garras semirretráteis que funcionam como pitões de tração, este felino foi esculpido 
+                        pela evolução para a velocidade explosiva. Ao contrário dos grandes felinos que rugem, a chita comunica através de vocalizações agudas e ronronares, apresentando uma estrutura social 
+                        flexível em que as fêmeas são solitárias e os machos formam frequentemente pequenas coligações.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_Chita.jpeg" alt="Habitat natural do Chita">
+                        <p>A chita habita preferencialmente savanas abertas, planícies semiáridas, prados extensos e zonas de arbustos dispersos, onde dispõe de visibilidade ampla e 
+                            espaço desimpedido para acelerar. Estes felinos dependem de ecossistemas ricos em herbívoros de pequeno e médio porte e com pontos elevados, como morros de 
+                            térmitas, que utilizam como postos de vigia para detetar presas e evitar predadores maiores. A sua distribuição natural concentra-se hoje em populações 
+                            fragmentadas da África Austral e Oriental, subsistindo também uma população criticamente ameaçada no Irão.</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>A chita é um carnívoro estrito especializado na caça diurna por perseguição visual em alta velocidade. A sua dieta é composta essencialmente por gazelas 
+                        (como a gazela-de-thomson), impalas, lebres, crias de gnus e aves terrestres. Aproximando-se furtivamente até uma distância segura, a chita inicia uma corrida 
+                        explosiva que pode ultrapassar os 100 km/h durante poucos segundos, derrubando a presa com um golpe das patas dianteiras e abatendo-a por estrangulamento antes 
+                        de recuperar o fôlego e alimentar-se rapidamente para evitar que leões ou hienas lhe roubem o abate.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>Possui duas linhas negras características — conhecidas como "linhas de lágrima" — que descem dos cantos internos dos olhos até à boca, ajudando a refletir o brilho intenso do sol e a melhorar o foco visual durante as perseguições diurnas.</li>
+                        <li>A sua cauda longa e musculada, que pode atingir até 80 centímetros, atua como um leme dinâmico de contrapeso, permitindo-lhe executar mudanças bruscas de direção a alta velocidade sem perder o equilíbrio.</li>
+                        <li>As crias nascem com uma densa camada de pelo longo e cinzento-prateado no dorso (chamada manto), que as camufla na vegetação seca e imita o aspeto do agressivo ratel (texugo-do-mel) para afastar potenciais predadores.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">As nossas Chitas</h3>
+                    <p>No Zoo Jonçela, </p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Carnivora</dd>
+
+                    <dt>Família</dt>
+                    <dd>Felidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Acinonyx</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Acinonyx jubatus</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>1,1 a 1,5 metros de comprimento</dd>
+
+                    <dt>Peso</dt>
+                    <dd>35 a 65 quilos</dd>
+
+                    <dt>Vida</dt>
+                    <dd>10 a 12 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 90 a 95 dias</dd>
+                    <dd>Altura: 30 centímetros</dd>
+                    <dd>Peso: 250 a 300 gramas</dd>
+                </dl>
+
+                <h3>Já ouviu alguma Chita?</h3>
+                    <button id="btnSom" class="botao-som">🔊 Ouvir o som</button>
+                    <audio id="somAnimal" src="../Som/Som_Chita.mp3"></audio>
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>

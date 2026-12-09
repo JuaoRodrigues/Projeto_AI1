@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leao</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/Leao1.jpg" alt="Leão">
+            <img class="slide" src="../FotosAnimais/Savana/Leao2.jpg" alt="Leão">
+            <img class="slide" src="../FotosAnimais/Savana/Leao3.jpg" alt="Leão">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+            <span class="bolinha" onclick="irParaSlide(2)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Leão</h1>
+            <h2 class="subtitulo">Panthera leo</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>O leão (Panthera leo) é um dos felinos mais imponentes e emblemáticos do planeta, destacando-se pela sua musculatura poderosa e pela presença majestosa. 
+                        Dotado de maxilares fortes, garras retráteis e, nos machos, uma juba densa que emoldura a cabeça e o pescoço, este predador de topo alia força bruta a 
+                        uma agilidade notável em curtas distâncias. Ao contrário da maioria dos restantes felinos, vive em grupos sociais estruturados — conhecidos como alcateias 
+                        ou bandos —, alternando longos períodos de descanso à sombra com momentos de intensa cooperação na defesa do território.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_Leao.jpeg" alt="Habitat natural do Leão">
+                        <p>O leão habita preferencialmente savanas abertas, planícies herbáceas, matagais secos e zonas de bosque pouco denso, evitando florestas tropicais fechadas 
+                            e desertos áridos. Estes mamíferos dependem de ecossistemas vastos com abundância de grandes herbívoros e pontos de água permanentes, onde possam emboscar 
+                            as presas e proteger as crias entre a vegetação alta. A sua distribuição natural concentra-se atualmente na África Subsariana, existindo ainda uma pequena 
+                            população isolada na floresta de Gir, no noroeste da Índia.</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>O leão é um carnívoro estrito e um predador de emboscada altamente eficiente. A sua dieta é composta essencialmente por mamíferos de médio e grande porte, como 
+                        zebras, gnus, búfalos, impalas e facoceros, recorrendo ocasionalmente a presas mais pequenas ou à apropriação de abates de outros predadores. A caça é maioritariamente 
+                        realizada em grupo pelas leoas, que coordenam movimentos de cerco durante o crepúsculo ou à noite para compensar a falta de resistência em perseguições longas, 
+                        abatendo a presa por asfixia através de uma mordedura precisa no pescoço.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>Os machos desenvolvem uma juba que escurece e adensa com a idade, servindo simultaneamente como proteção física durante combates territoriais e como indicador de saúde e vigor para as fêmeas.</li>
+                        <li>O rugido de um leão adulto pode ser ouvido a cerca de 8 quilómetros de distância, sendo utilizado para marcar o território, intimidar rivais e localizar outros membros do grupo.</li>
+                        <li>Passam entre 16 e 20 horas por dia a descansar ou a dormir, uma estratégia essencial para conservar energia face ao elevado gasto calórico exigido pelas caçadas e pelo calor das savanas.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">Os nossos Leões</h3>
+                    <p>No Zoo Jonçela, um grupo imponente de leões — liderado pelo majestoso macho Simba e acompanhado pelas leoas Nala e Kiara — impõe respeito na zona da savana africana do parque. 
+                        Com 7 anos de idade, o Simba exibe uma juba espessa de tons dourados e castanho-escuros, medindo cerca de 2,1 metros de comprimento e pesando perto de 210 kg. A Nala e a Kiara, 
+                        com 6 e 4 anos, apresentam uma compleição ágil e musculada, pesando cerca de 145 kg cada. O grupo partilha um amplo recinto naturalizado com afloramentos rochosos, zonas sombreadas e 
+                        pontos elevados de observação, onde demonstram a sua forte coesão social.</p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Carnivora</dd>
+
+                    <dt>Família</dt>
+                    <dd>Felidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Panthera</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Panthera leo</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>1,4 a 2,5 metros de comprimento</dd>
+
+                    <dt>Peso</dt>
+                    <dd>120 a 250 quilos</dd>
+
+                    <dt>Vida</dt>
+                    <dd>10 a 15 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 110 dias</dd>
+                    <dd>Altura: 30 a 35 centímetros</dd>
+                    <dd>Peso: 1,2 a 2 quilos</dd>
+                </dl>
+
+                <h3>Já ouviu algum Leão?</h3>
+                    <button id="btnSom" class="botao-som">🔊 Ouvir o som</button>
+                    <audio id="somAnimal" src="../Som/Som_Leao.mp3"></audio>
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>

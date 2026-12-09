@@ -2,7 +2,7 @@ body {
     background-color: whitesmoke;
 }
 
-/*OLAAAAA*/
+
 /* --------------------- TITULOS --------------------- */
 .titulo {
     font-family: Georgia, serif;
@@ -207,34 +207,3 @@ li::marker {
 }
 
 
-/* --------------------- RODAPE --------------------- */
-.rodape {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    margin-top: 4%;
-    padding: 3% 6%;
-    background-color: darkolivegreen;
-}
-
-.logo-rodape {
-    width: 130px;
-}
-
-.rodape-links {
-    display: flex;
-    gap: 3em;
-}
-
-.rodape-links a {
-    font-family: Arial, sans-serif;
-    font-size: 100%;
-    font-weight: bold;
-    color: white;
-    text-decoration: none;
-    text-transform: uppercase;
-}
-
-.rodape-links a:hover {
-    color: #bdb9b4;
-}

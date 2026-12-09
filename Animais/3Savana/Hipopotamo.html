@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hipopotamo</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/Hipopotamo1.jpg" alt="Hipopotamo">
+            <img class="slide" src="../FotosAnimais/Savana/Hipopotamo2.jpg" alt="Hipopotamo">
+            <img class="slide" src="../FotosAnimais/Savana/Hipopotamo3.jpg" alt="Hipopotamo">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+            <span class="bolinha" onclick="irParaSlide(2)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Hipopotamo</h1>
+            <h2 class="subtitulo">Hippopotamus amphibius</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>O hipopótamo-comum (Hippopotamus amphibius) é um dos maiores mamíferos semiaquáticos do planeta, destacando-se pelo seu corpo maciço em forma de barril, patas curtas e robustas 
+                        e uma cabeça enorme dotada de mandíbulas extraordinariamente poderosas. Com os olhos, as orelhas e as narinas posicionados no topo do crânio, permanece quase totalmente 
+                        submerso enquanto respira e vigia o ambiente à sua volta. Altamente territorial na água e gregário por natureza, vive em grupos liderados por um macho dominante, revelando 
+                        uma agilidade surpreendente tanto a caminhar no fundo dos rios como a correr em terra firme.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_Hipopotamo.jpeg" alt="Habitat natural do Hipopotamo">
+                        <p>O hipopótamo-comum habita preferencialmente rios de corrente lenta, lagos, pântanos e zonas húmidas rodeadas por pastagens abertas e abundantes. Estes mamíferos dependem de 
+                            águas suficientemente profundas para manterem o corpo submerso e fresco durante as horas de maior calor, saindo para terra firme ao anoitecer para pastar. A sua distribuição 
+                            natural concentra-se atualmente em rios e lagos da África Subsariana, desempenhando um papel ecológico essencial ao fertilizar os cursos de água com os seus dejetos.</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>O hipopótamo-comum é um herbívoro pastador que se alimenta sobretudo durante a noite, podendo percorrer vários quilómetros em terra para procurar alimento. A sua dieta é 
+                        composta quase exclusivamente por ervas rasteiras, consumindo cerca de 35 a 50 quilos de vegetação por noite, complementada ocasionalmente por plantas aquáticas. Para se 
+                        alimentar, utiliza os seus lábios largos, firmes e musculados como uma tesoura natural para arrancar a erva rente ao solo, reservando os longos dentes caninos e incisivos 
+                        para a defesa e disputas territoriais.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>A sua pele sensível segrega uma substância oleosa avermelhada — frequentemente confundida com "suor de sangue" — que atua simultaneamente como protetor solar natural, hidratante e agente antibacteriano.</li>
+                        <li>Apesar de viver na água, o hipopótamo não nada no sentido convencional: devido à sua elevada densidade óssea e muscular, caminha ou impulsiona-se pelo fundo dos rios, podendo suster a respiração até cerca de 5 minutos.</li>
+                        <li>Os seus dentes caninos inferiores crescem continuamente ao longo da vida, podendo ultrapassar os 50 centímetros de comprimento, e mantêm-se afiados através do atrito constante contra os dentes superiores.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">Os nossos Hipopotamos</h3>
+                    <p>No Zoo Jonçela, um imponente grupo de hipopótamos-comuns — liderado pelo robusto macho Zambeze e acompanhado pelas fêmeas Limpopo e Chobe — encanta os visitantes na zona ribeirinha 
+                        do parque. Com 12 anos de idade, o Zambeze exibe uma compleição maciça e presença imponente, medindo cerca de 1,55 metros de altura ao garrote e pesando perto de 2.300 kg. 
+                        A Limpopo e a Chobe, com 10 e 7 anos, mostram-se tranquilas e muito unidas, pesando cerca de 1.750 kg e 1.500 kg, respetivamente. O grupo partilha um amplo habitat 
+                        aquático com lago profundo e zonas de pastagem naturalizadas, onde alternam mergulhos relaxantes com momentos de descanso ao sol.</p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Artiodactyla</dd>
+
+                    <dt>Família</dt>
+                    <dd>Hippopotamidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Hippopotamus</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Hippopotamus amphibius</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>3,3 a 5,2 metros de comprimento</dd>
+
+                    <dt>Peso</dt>
+                    <dd>1,3 a 3,2 toneladas</dd>
+
+                    <dt>Vida</dt>
+                    <dd>40 a 50 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 8 meses</dd>
+                    <dd>Altura: 1,2 a 1,3 metros</dd>
+                    <dd>Peso: 25 a 50 quilos</dd>
+                </dl>
+
+                <h3>Já ouviu algum Hipopotamo?</h3>
+                    <button id="btnSom" class="botao-som">🔊 Ouvir o som</button>
+                    <audio id="somAnimal" src="../Som/Som_HipopotamoPigmeu.mp3"></audio>
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>

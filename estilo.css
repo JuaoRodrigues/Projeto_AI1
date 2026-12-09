@@ -2,16 +2,15 @@ html {
     scroll-behavior: smooth; 
 }
 
-
-
 body {
     margin: 0;
     padding: 0;
+    background-color: whitesmoke;
 }
 
 .carrossel {
     position: relative;
-    /* O width e o height a 100 garantei que as imagens do slider estão a preencher a tela de qualquer utilizador O*/
+    /* O width e o height a 100 garantei que as imagens do slider estão a preencher a tela de qualquer utilizador */
     width: 100%;
     height: 100vh;
     overflow: hidden; /* Garante que nada sai fora das margens */
@@ -237,7 +236,6 @@ svg path {
 .zona-laranja:hover { fill: rgba(255, 140, 0, 0.45);  }
 .zona-roxa:hover    { fill: rgba(128, 0, 128, 0.45);  }
 .zona-verde:hover   { fill: rgba(34, 139, 34, 0.45);  }
-.zona-azul:hover    { fill: rgba(0, 0, 255, 0.45);    }
 .zona-vermelha:hover{ fill: rgba(255, 0, 0, 0.45);    }
 .zona-rosa:hover    { fill: rgba(255, 192, 203, 0.45);}
 
@@ -299,7 +297,6 @@ svg path {
 .ponto-laranja { background-color: rgba(255, 140, 0, 0.9);  }
 .ponto-roxo    { background-color: rgba(128, 0, 128, 0.9);  }
 .ponto-verde   { background-color: rgba(34, 139, 34, 0.9);  }
-.ponto-azul    { background-color: rgba(0, 0, 255, 0.9);    }
 .ponto-vermelho{ background-color: rgba(255, 0, 0, 0.9);    }
 .ponto-rosa    { background-color: rgba(255, 192, 203, 0.9);}
 
@@ -414,4 +411,36 @@ svg path {
 
 .botao-quiz:hover {
     background-color: #3E2C23;
+}
+
+/* --------------------- RODAPE --------------------- */
+.rodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 4%;
+    padding: 3% 6%;
+    background-color: darkolivegreen;
+}
+
+.logo-rodape {
+    width: 130px;
+}
+
+.rodape-links {
+    display: flex;
+    gap: 3em;
+}
+
+.rodape-links a {
+    font-family: Arial, sans-serif;
+    font-size: 100%;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.rodape-links a:hover {
+    color: #bdb9b4;
 }

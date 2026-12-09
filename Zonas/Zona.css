@@ -1,0 +1,144 @@
+/* --------------------- BASE --------------------- */
+/* Tira as margens por defeito do browser */
+body {
+    margin: 0;
+    background-color: whitesmoke;               /* mesmo fundo do resto do site */
+    font-family: 'Raleway', Arial, sans-serif;  /* Raleway; se não carregar, usa Arial */
+}
+
+/* --------------------- MENU DA PÁGINA DE ZONA --------------------- */
+/* O header fica preso ao topo (o sticky tem de estar no header, não na nav) */
+.cabecalho-zona {
+    position: sticky;
+    top: 0;
+    z-index: 100;               /* fica por cima das fotos ao fazer scroll */
+}
+
+/* Menu no topo da página: verde sólido e dentro do fluxo (não tapa o conteúdo).
+   O "body" à frente dá prioridade sobre as regras do estilo.css */
+body #menu-navegacao.menu-zona {
+    position: relative;
+    background-color: darkolivegreen;        /* mesma cor do rodapé */
+    transition: background-color 0.4s ease;  /* muda de cor com suavidade */
+}
+
+/* Menu depois de fazer scroll (classe .fixo posta pelo script.js): verde desvanecido */
+body #menu-navegacao.menu-zona.fixo {
+    position: relative;
+    background-color: rgba(85, 107, 47, 0.40);
+    backdrop-filter: blur(4px);                /* desfoca as fotos por trás */
+}
+
+/* Com o rato em cima, volta ao verde sólido (também no estado .fixo) */
+body #menu-navegacao.menu-zona:hover,
+body #menu-navegacao.menu-zona.fixo:hover {
+    background-color: rgb(85, 107, 47);
+}
+
+.marca-zona {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+}
+
+.titulo-cabecalho {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 300%;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: white;
+}
+
+html {
+    scroll-padding-top: 170px;
+}
+
+/* --------------------- CONTEÚDO --------------------- */
+.pagina-zona {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3em 4%;
+}
+
+.cabecalho-seccao {
+    border-left: 5px solid #6b8644;
+    padding: 20px 24px;
+    border-radius: 0 10px 10px 0;
+    margin: 28px 0 24px 0;
+}
+
+.cabecalho-seccao .titulo-zona {
+    margin: 0 0 6px 0;
+    font-size: 2.3rem;
+    color: #2c3b1c;
+}
+
+.cabecalho-seccao h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: #525d48;
+}
+
+
+/* --------------------- GRELHA DE ANIMAIS --------------------- */
+.grelha-animais {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;        /* centra os cartões que sobram na última linha */
+    column-gap: 4%;
+    row-gap: 6em;
+}
+
+
+.cartao-animal {
+    display: block;
+    width: calc((100% - 8%) / 3);   /* 3 por linha (100% menos os 2 espaços de 4%) */
+    text-decoration: none;
+    text-align: center;             /* centra o nome por baixo da foto */
+}
+
+.cartao-animal img {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.cartao-animal h3 {
+    margin: 1em 0 0 0;
+    font-size: 110%;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    color: #333;
+}
+
+
+.cartao-animal:hover h3 {
+    color: #8B5A2B;         /* Ao passar o rato, o nome muda de cor */
+}
+
+
+/* --------------------- RESPONSIVO --------------------- */
+/* Tablet: 2 colunas */
+@media (max-width: 900px) {
+    .cartao-animal {
+        width: calc((100% - 4%) / 2);   /* 2 por linha (100% menos 1 espaço de 4%) */
+    }
+}
+
+/* Telemóvel: 1 coluna */
+@media (max-width: 600px) {
+    .cartao-animal {
+        width: 100%;
+    }
+    .grelha-animais {
+        row-gap: 3em;
+    }
+    .titulo-cabecalho {
+        font-size: 140%;
+    }
+}

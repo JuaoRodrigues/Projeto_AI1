@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rinoceronte Indiano</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/RinoceronteIndiano1.avif" alt="Rinoceronte Indiano">
+            <img class="slide" src="../FotosAnimais/Savana/RinoceronteIndiano2.jpg" alt="Rinoceronte Indiano">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Rinoceronte Indiano</h1>
+            <h2 class="subtitulo">Rhinoceros unicornis</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>O rinoceronte-indiano (Rhinoceros unicornis) é o maior dos rinocerontes asiáticos e um dos mamíferos terrestres mais imponentes do planeta, destacando-se pela sua pele espessa e 
+                        cinzento-acastanhada dividida por pregas profundas que lhe conferem o aspeto de uma armadura medieval. Dotado de um único corno negro e robusto no focinho e de tubérculos 
+                        salientes semelhantes a rebites nos ombros e nos quartos traseiros, este gigante alia um porte maciço a uma agilidade surpreendente. Embora seja maioritariamente solitário 
+                        e territorial, tolera a presença de outros indivíduos em zonas de banho e pastagem abundantes, comunicando através de bufar, grunhidos e marcas odoríferas.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_RinoceronteIndiano.jpeg" alt="Habitat natural do Rinoceronte Indiano">
+                        <p>O rinoceronte-indiano habita preferencialmente planícies aluviais de ervas altas, zonas pantanosas, margens de rios e florestas ribeirinhas no sopé dos Himalaias. 
+                            Estes mamíferos dependem de ecossistemas húmidos com acesso permanente a cursos de água e charcos de lama, onde se submergem regularmente para regular a temperatura 
+                            corporal e proteger a pele de parasitas e insetos. A sua distribuição natural concentra-se atualmente no nordeste da Índia (com destaque para o Parque Nacional de 
+                            Kaziranga, em Assam) e nas terras baixas do sul do Nepal.</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>O rinoceronte-indiano é um herbívoro essencialmente pastador que se alimenta sobretudo durante as primeiras horas da manhã, ao final da tarde e durante a noite. A sua dieta 
+                        é composta maioritariamente por gramíneas altas, complementadas por folhas, rebentos, ramos de arbustos, frutos caídos e plantas aquáticas. Para se alimentar de forma 
+                        versátil, utiliza o seu lábio superior preênsil e pontiagudo: dobra-o para dentro para arrancar erva rente ao solo em zonas abertas ou estica-o como um gancho para agarrar 
+                        folhas e ramos mais altos.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>Ao contrário dos rinocerontes africanos, que possuem dois cornos, o rinoceronte-indiano apresenta apenas um corno único composto inteiramente por queratina — a mesma proteína presente nas unhas e no cabelo humanos.</li>
+                        <li>Apesar do seu peso superior a duas toneladas, é um excelente nadador capaz de atravessar rios largos e de se alimentar de plantas submersas, conseguindo também atingir velocidades superiores a 45 km/h em terra firme.</li>
+                        <li>Durante as disputas territoriais, utiliza sobretudo os longos e afiados dentes incisivos inferiores — conhecidos como presas — em vez do corno para desferir golpes nos adversários.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">Os nossos Rinocerontes Indianos</h3>
+                    <p>No Zoo Jonçela, um imponente par de rinocerontes-indianos — formado pelo robusto macho Kazir e pela fêmea Rani — impressiona todos os visitantes na zona asiática do parque. 
+                        Com 11 anos de idade, o Kazir exibe uma pele com pregas bem marcadas e um corno vigoroso, medindo cerca de 1,85 metros de altura ao garrote e pesando perto de 2.150 kg. 
+                        A Rani, com 9 anos, apresenta uma compleição forte e temperamento calmo, medindo cerca de 1,70 metros de altura e pesando aproximadamente 1.750 kg. Ambos partilham um 
+                        amplo recinto naturalizado com lagoa de imersão, zonas de lama, vegetação densa e prados abertos, onde alternam banhos refrescantes com momentos tranquilos de pastagem.</p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Perissodactyla</dd>
+
+                    <dt>Família</dt>
+                    <dd>Rhinocerotidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Rhinoceros</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Rhinoceros unicornis</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>3,1 a 3,8 metros de comprimento</dd>
+
+                    <dt>Peso</dt>
+                    <dd>1,6 a 2,5 toneladas</dd>
+
+                    <dt>Vida</dt>
+                    <dd>35 a 45 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 16 meses</dd>
+                    <dd>Altura: 1,0 a 1,2 metros</dd>
+                    <dd>Peso: 55 a 70 quilos</dd>
+                </dl>
+
+                <h3>Já ouviu algum Rinoceronte Indiano?</h3>
+                    <button id="btnSom" class="botao-som">🔊 Ouvir o som</button>
+                    <audio id="somAnimal" src="../Som/Som_Rinoceronte.mp3"></audio>
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>

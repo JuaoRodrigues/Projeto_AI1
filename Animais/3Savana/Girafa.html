@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girafa</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/Girafa1.jpg" alt="Girafa">
+            <img class="slide" src="../FotosAnimais/Savana/Girafa2.jpg" alt="Girafa">
+            <img class="slide" src="../FotosAnimais/Savana/Girafa3.jpg" alt="Girafa">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+            <span class="bolinha" onclick="irParaSlide(2)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Girafa</h1>
+            <h2 class="subtitulo">Giraffa camelopardalis</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>A girafa (Giraffa camelopardalis) é o animal terrestre mais alto do planeta, destacando-se pelo seu pescoço extraordinariamente longo, pelas patas esguias e pela pelagem 
+                        ornamentada com manchas poligonais em tons de castanho-dourado separadas por linhas claras. Dotada de dois pequenos cornos cobertos de pele no topo da cabeça — chamados 
+                        ossicones — e de uma visão panorâmica privilegiada, esta espécie alia uma silhueta inconfundível a uma elegância serena. Vive em grupos sociais abertos e flexíveis, 
+                        deslocando-se com passadas amplas e graciosas pelas planícies arborizadas.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_Girafa.jpeg" alt="Habitat natural do Girafa">
+                        <p>A girafa habita preferencialmente savanas abertas, bosques de acácia, planícies arborizadas e zonas de matagal seco com copas dispersas. Estes mamíferos dependem de 
+                            ecossistemas onde existam árvores e arbustos de porte médio e alto que lhes forneçam alimento durante todo o ano, recorrendo a pontos de água apenas de forma esporádica 
+                            graças à humidade obtida nas folhas frescas. A sua distribuição natural estende-se por diversas regiões fragmentadas da África Subsariana, desde a África Ocidental e 
+                            Central até à África Oriental e Austral.</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>A girafa é um herbívoro ruminante especializado na alimentação em altura, acedendo a folhagem fora do alcance da maioria dos restantes herbívoros terrestres. A sua dieta 
+                        é composta sobretudo por folhas, rebentos, flores e vagens de acácias e outras árvores lenhosas, podendo consumir mais de 30 quilos de matéria vegetal por dia. Para se 
+                        alimentar entre ramos espinhosos, utiliza uma língua azul-arroxeada preênsil com cerca de 45 a 50 centímetros de comprimento, protegida por lábios espessos e saliva viscosa.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>Apesar de o seu pescoço poder ultrapassar os 2 metros de comprimento, possui exatamente sete vértebras cervicais — o mesmo número que os seres humanos e quase todos os restantes mamíferos, embora cada vértebra possa medir mais de 25 centímetros.</li>
+                        <li>O padrão de manchas da pelagem é único em cada indivíduo, funcionando como uma impressão digital natural que ajuda na camuflagem e na termorregulação.</li>
+                        <li>Dorme muito pouco — frequentemente menos de duas horas por dia, divididas em breves sestas de apenas alguns minutos — e dá à luz de pé, fazendo com que a cria caia de uma altura de cerca de dois metros sem sofrer ferimentos.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">As nossas Girafas</h3>
+                    <p>No Zoo Jonçela, um elegante grupo de girafas — liderado pelo imponente macho Kilimanjaro e acompanhado pelas fêmeas Savana e Acácia — destaca-se na grande planície 
+                        africana do parque. Com 9 anos de idade, o Kilimanjaro exibe uma pelagem de manchas bem contrastadas e uma postura altiva, atingindo cerca de 5,3 metros de altura e 
+                        pesando perto de 1.350 kg. A Savana e a Acácia, com 7 e 5 anos, apresentam uma compleição graciosa e temperamento curioso, medindo cerca de 4,6 metros e 4,3 metros de 
+                        altura e pesando aproximadamente 920 kg e 840 kg. O grupo partilha um amplo recinto naturalizado com árvores de copa alta, plataformas elevadas de alimentação e amplas 
+                        zonas de passeio, onde cativam todos os visitantes.</p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Artiodactyla</dd>
+
+                    <dt>Família</dt>
+                    <dd>Giraffidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Giraffa</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Giraffa camelopardalis</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>4,5 a 5,7 metros de altura</dd>
+
+                    <dt>Peso</dt>
+                    <dd>0,8 a 1,9 toneladas</dd>
+
+                    <dt>Vida</dt>
+                    <dd>20 a 25 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 15 meses</dd>
+                    <dd>Altura: 1,8 a 2,0 metros</dd>
+                    <dd>Peso: 50 a 70 quilos</dd>
+                </dl>
+
+                <h3>Já ouviu alguma Girafa?</h3>
+                    <button id="btnSom" class="botao-som">🔊 Ouvir o som</button>
+                    <audio id="somAnimal" src="../Som/Som_Girafa.mp3"></audio>
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Okapi</title>
+    <link rel="stylesheet" href="../../estilo.css">
+    <link rel="stylesheet" href="../Animais.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <nav id="menu-navegacao">
+            <a href="../../Inicio.html">
+                <img class="logo-canto" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+            
+
+            <div class="links-menu">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habitat">Habitat</a>
+                <a href="#dieta">Dieta</a>
+                <a href="#curiosidades">Curiosidades</a>
+
+                <div class="relogio">
+                    <p id="DataHora"></p>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+        <!-- O Slider -->
+        <div class="carrossel">
+            <img class="slide ativo" src="../FotosAnimais/Savana/Okapi1.jpg" alt="Okapi">
+            <img class="slide" src="../FotosAnimais/Savana/Okapi2.jpg" alt="Okapi">
+
+            <!-- Setas de navegação -->
+            <button class="seta seta-esq" onclick="mudarSlide(-1)">❮</button>
+            <button class="seta seta-dir" onclick="mudarSlide(1)">❯</button>
+        </div>
+
+        <div class="bolinhas-container">
+            <!-- Cada bolinha chama uma função para ir para a foto específica (0, 1 ou 2) -->
+            <span class="bolinha ativo" onclick="irParaSlide(0)"></span>
+            <span class="bolinha" onclick="irParaSlide(1)"></span>
+        </div>
+    
+
+
+
+        <section id="sobre">
+            <h1 class="titulo">Okapi</h1>
+            <h2 class="subtitulo">Okapia johnstoni</h2>
+            
+        </section>
+
+        <div class="conteudo-animal">
+            <div class="principal">
+
+                <section>
+                    <p>O okapi (Okapia johnstoni) é um dos mamíferos mais enigmáticos e esquivos do continente africano, destacando-se pela sua aparência singular que combina uma pelagem 
+                        aveludada castanho-escura com riscas horizontais brancas e pretas nos membros posteriores e anteriores. Apesar de as suas marcas evocarem uma zebra, é o único parente 
+                        vivo da girafa, partilhando com ela o crânio alongado, as grandes orelhas móveis e, nos machos, dois pequenos chifres cobertos de pele chamados ossicones. Animal 
+                        solitário e de hábitos discretos, desloca-se silenciosamente pela floresta densa graças à sua camuflagem eficaz e aos seus sentidos extremamente apurados.</p>
+                </section>
+
+                <section id="habitat">
+                    <h3 class="titulo-seccao">Habitat Natural</h3>
+                    <div class="mapas">
+                        <img class="mapa-imagem" src="../Mapas/Mapa_Okapi.jpeg" alt="Habitat natural do Okapi">
+                        <p>O okapi habita preferencialmente florestas tropicais húmidas densas e de dossel fechado, especialmente nas proximidades de cursos de água, clareiras naturais e 
+                            zonas com vegetação rasteira abundante. Estes mamíferos dependem de ecossistemas florestais intocados que lhes proporcionam cobertura contra predadores, como o 
+                            leopardo, e acesso constante a rebentos tenros. A sua distribuição natural é endémica e restrita ao nordeste da República Democrática do Congo, concentrando-se 
+                            sobretudo na Floresta Tropical de Ituri.</p>
+                    </div>
+                </section>
+
+
+                <section id="dieta">
+                    <h3 class="titulo-seccao">Dieta</h3>
+                    <p>O okapi é um herbívoro estrito e seletivo, adaptado ao consumo de vegetação florestal. A sua dieta é composta essencialmente por folhas, rebentos, botões florais, frutos, 
+                        fetos e fungos, complementada pela ingestão ocasional de argila sulfurosa das margens dos rios para obter sais minerais essenciais. Para se alimentar, utiliza uma língua 
+                        azulada extremamente longa e preênsil — que pode atingir entre 30 e 35 centímetros — com a qual envolve e arranca folhas dos ramos mais altos sem danificar os caules.</p>
+                </section>
+
+
+                <section id="curiosidades">
+                    <h3 class="titulo-seccao">Curiosidades</h3>
+
+                    <ul>
+                        <li>A sua língua é tão comprida que o okapi consegue usá-la para limpar os próprios olhos e o interior das orelhas, além de servir como ferramenta principal para recolher alimento.</li>
+                        <li>Foi um dos últimos grandes mamíferos a ser descrito pela ciência ocidental, tendo sido oficialmente catalogado apenas em 1901, permanecendo até então conhecido fora de África apenas através dos relatos dos povos indígenas Mbuti.</li>
+                        <li>As riscas brancas e pretas nas patas funcionam como uma excelente camuflagem disruptiva na luz filtrada da floresta e ajudam as crias a seguirem facilmente a mãe através da vegetação densa.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h3 class="titulo-seccao">Os nossos Okapis</h3>
+                    <p>No Zoo Jonçela, um tranquilo par de okapis — formado pelo macho Kivu e pela fêmea Ituri — encanta os visitantes na zona da floresta equatorial do parque. Com 7 anos de 
+                        idade, o Kivu exibe uma pelagem castanho-chocolate brilhante e riscas bem definidas nas patas, medindo cerca de 1,65 metros de altura ao garrote e pesando perto de 245 kg. 
+                        A Ituri, com 6 anos, apresenta um porte ligeiramente mais robusto, medindo cerca de 1,75 metros de altura e pesando aproximadamente 280 kg. Ambos partilham um recinto 
+                        arborizado e sombreado, rico em vegetação densa e pequenos cursos de água, que recria fielmente o ambiente das florestas congolesas.</p>
+                </section>
+            </div>
+
+            <aside class="aba-lateral">
+                <h3>Informações</h3>
+                <dl>
+                    <dt>Classe</dt>
+                    <dd>Mammalia</dd>
+
+                    <dt>Ordem</dt>
+                    <dd>Artiodactyla</dd>
+
+                    <dt>Família</dt>
+                    <dd>Giraffidae</dd>
+
+                    <dt>Género</dt>
+                    <dd>Okapia</dd>
+
+                    <dt>Espécie</dt>
+                    <dd>Okapia johnstoni</dd>
+
+                    <dt>Tamanho</dt>
+                    <dd>1,9 a 2,5 metros de comprimento</dd>
+
+                    <dt>Peso</dt>
+                    <dd>200 a 350 quilos</dd>
+
+                    <dt>Vida</dt>
+                    <dd>20 a 30 anos</dd>
+
+                    <dt>Ao nascer</dt>
+                    <dd>Gestação: 15 meses</dd>
+                    <dd>Altura: 75 a 80 centímetros</dd>
+                    <dd>Peso: 16 a 30 quilos</dd>
+                </dl>
+            </aside>
+            
+        </div>
+
+        <section class="mais-animais" id="mais-animais">
+            <h2 class="titulo-grelha">Descubra mais animais da floresta</h2>
+
+            <div class="grelha">
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+
+                <a class="cartao" href=".html">
+                    <img src="../FotosAnimais/" alt="imagem de ___">
+                    <span>___</span>
+                </a>
+            </div>
+        </section>
+
+
+        <footer class="rodape">
+            <a href="../../Inicio.html">
+                <img class="logo-rodape" src="../../Logos/logo_leao.png" alt="Logo do Zoo Jonçela">
+            </a>
+
+            <nav class="rodape-links">
+                <a href="../../Bilhetes.html">Bilhetes</a>
+                <a href="../../Contactos.html">Contactos</a>
+            </nav>
+        </footer>
+
+
+    </main>
+    <script src="../../script.js"></script>
+</body>
+</html>
